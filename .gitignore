@@ -1,0 +1,34 @@
+# MacOS system stuff
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node.js stuff
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+dist/
+build/
+.env
+.env.*
+*.js.map
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+
+# Vitest
+.vitest/
+coverage/
+
+# Misc
+*.swp
+*.bak
+*.tmp
+*.zip
+
