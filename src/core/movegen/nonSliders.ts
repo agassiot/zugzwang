@@ -1,7 +1,7 @@
 import { Piece } from '../state/board'
 import { Move } from './types';
 import { generateKnightMoves } from './knights';
-import { generateKingMoves } from './king';
+import { generateKingMoves } from './kings';
 import { generatePawnMoves } from './pawns';
 import { BoardState, Color, Piece } from '../state/board';
 

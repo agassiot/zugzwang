@@ -1,4 +1,4 @@
-import { generateKingMoves } from '../../src/core/movegen/king';
+import { generateKingMoves } from '../../src/core/movegen/kings';
 import { createEmptyBoard, BoardState } from '../../src/core/state/board';
 import { setBit } from '../../src/utils/bitboard';
 
