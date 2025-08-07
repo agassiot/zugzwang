@@ -57,6 +57,10 @@ export function bb_IsSet(a: bb64, bitIndex: number): boolean {
         
 }
 
+export function bb_IsZero(bb: bb64): boolean {
+    return bb.lo === 0 && bb.hi === 0;
+}
+
 export function bb_Set(a: bb64, bitIndex: number): bb64 {
     return bitIndex < 32 
         ? { lo: a.lo | (1 << bitIndex), hi: a.hi }
